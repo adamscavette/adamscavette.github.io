@@ -4,11 +4,11 @@
 <ul>
 <p><li><a href="https://www.philadelphiafed.org/-/media/FRBP/Assets/working-papers/2026/wp26-30.pdf">The Local Economic Impact of Coal Mine Closures</a><br> with David Nason and <a href="https://rri.wvu.edu/who-we-are/staff/heather-m-stephens-ph-d">Heather Stephens</a><br> <strong><i>FRB Philadelphia Working Paper 26-30</i></strong></li></p>
 <p><li><a>Can Environmental Regulations Protect Resources Without Restricting Housing? Evidence from a Dual-Zone Land Use Policy</a><br> with John Borrmann, Theresa Dunne, and Paul Gottlieb<br><i>Under Review</i></li></p>
-<p><li><a>The Post-Fentanyl Urbanization of the Opioid Epidemic</a><br> with Alexander Kucera and <a href="https://zachporreca.github.io/">Zachary Porreca</a><br><i>Revisions requested at <strong>Journal of Regional Science</strong></i></li></p>
 </ul>
 
 <h2>Peer-Reviewed Publications</h2>
 <ul>
+<p><li><a>The Post-Fentanyl Urbanization of the Opioid Epidemic</a><br> with Alexander Kucera and <a href="https://zachporreca.github.io/">Zachary Porreca</a><br><i><strong>Journal of Regional Science</strong></i>, forthcoming.</li></p>
 <p><li><a href="jump_scavette_2025_universitiesrecessionproof.pdf">Do Research Universities Recession Proof Their Regions? Evidence from State Flagship College Towns</a><br> with <a href="https://www.robcalvertjump.com/">Robert Calvert Jump</a><br> <strong><i>Journal of Economic Geography</i></strong>, 2025.</li></p>
 <p><li><a href="OTrakounScavette_SOS_EL_2025.pdf">A Better Sahm Rule? Introducing the SOS Recession Indicator</a><br> with <a href="https://www.richmondfed.org/research/people/otrakoun">John O'Trakoun</a><br> <strong><i>Economics Letters</i></strong>, 2025.</li></p>
 <p><li><a href="JumpScavette_NRF_JUE_2024.pdf">JUE Insight: The Labor Market Effects of Place-Based Policies: Evidence from England's Neighbourhood Renewal Fund</a><br> with <a href="https://www.robcalvertjump.com/">Robert Calvert Jump</a><br> <strong><i>Journal of Urban Economics</i></strong>, 2024.</li></p>
